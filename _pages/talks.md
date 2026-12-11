@@ -6,6 +6,7 @@ layout: archive
 ---
 
 ## Selected Talks
+- 2026/12: Invited talk at [ICSDS 2026](https://sites.google.com/view/ims-icsds2026/home) on _Causal Robustness from Synthetic Environments_. 
 - 2026/07: Invited talk at [PCIC 2026](https://spco.cc/pcic2026/) on _Data Fusion with Equivalence Testing_. 
 - 2025/05: Oral presentation at [ACIC 2026](https://sci-info.org/2026-meeting-2/) on _Frengression_ in the _The Use and Generation of Synthetic Data in Causal Inference_ session.
 - 2025/05: Poster at [ACIC 2026](https://sci-info.org/2026-meeting-2/) on _Data Fusion with Distributional Equivalence Test-then-pool_.
